@@ -1,9 +1,9 @@
-const CACHE = 'random-things-v3';
+const CACHE = 'random-things-v4';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './data.js',
+  './data.js?v=4',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
